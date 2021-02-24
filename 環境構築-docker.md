@@ -15,7 +15,7 @@
 　docker-compose build workspace mysql apache2 nginx php-fpm<br>
 
 # 5、コンテナの起動
-　docker-compose up -d workspace apache2 mysq<br>
+　docker-compose up -d workspace apache2 mysql<br>
   docker-compose up -d workspace apache2<br>
 
 # ６、コンテナ内に入る
