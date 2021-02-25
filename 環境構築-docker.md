@@ -20,4 +20,4 @@
 
 # ６、コンテナ内に入る
 　docker-compose exec サービス名 bash<br>
-※サービス名はdocker-compose statusで確認<br>
+※サービス名はdocker-compose psで確認<br>
