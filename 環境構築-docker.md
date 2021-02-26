@@ -16,7 +16,7 @@
 
 # 5、コンテナの起動
 　docker-compose up -d workspace apache2 mysql<br>
-  docker-compose up -d workspace apache2<br>
+　docker-compose up -d workspace apache2<br>
 
 # ６、コンテナ内に入る
 　docker-compose exec サービス名 bash<br>
